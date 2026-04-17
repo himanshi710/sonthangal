@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "pages:sync": "node scripts/sync-pages.mjs",
+    "pages:build": "npm run build && npm run pages:sync",
     "lint": "eslint .",
     "preview": "vite preview"
   },
